@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest>=9,<10
+ruff>=0.17,<0.18
+aiosmtpd>=1.4,<2
+trustme>=1.2,<2

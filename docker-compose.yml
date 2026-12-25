@@ -3,9 +3,13 @@ services:
     build: .
     image: ai-email-dispatcher
     ports:
-      - "8501:8501"
+      # Only this computer can open the app. Read "Deployment" in the README before changing it.
+      - "127.0.0.1:8501:8501"
     env_file:
       - .env
     volumes:
-      - .:/app
+      - dispatcher-data:/app/data
     restart: unless-stopped
+
+volumes:
+  dispatcher-data:
