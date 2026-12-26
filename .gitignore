@@ -1,2 +1,18 @@
 .env
+.env.*
+!.env.example
 __pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.streamlit/secrets.toml
+data/
+
+# Real mailing lists stay out of git
+Recipient.txt
+recipients*.txt
+recipients*.csv
+campaign-report-*.csv
+!examples/*
